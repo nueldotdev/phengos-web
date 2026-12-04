@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@theme inline {
+  /* Brand palette */
+  --color-navy: #0B1F3A;
+  --color-navy-dark: #07152A;
+  --color-gold: #D4AF5A;
+  --color-gold-hover: #C29B44;
+  --color-ivory: #F7F5EF;
+  --color-muted: #3B4A63;
+
+  /* Typography registered from next/font/google CSS variables */
+  --font-cinzel: var(--font-cinzel), Georgia, serif;
+  --font-newsreader: var(--font-newsreader), Georgia, serif;
+  --font-figtree: var(--font-figtree), system-ui, -apple-system, sans-serif;
+
+  /* Semantic font aliases */
+  --font-display: var(--font-cinzel);
+  --font-heading: var(--font-newsreader);
+  --font-sans: var(--font-figtree);
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5.5rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+body {
+  background-color: #ffffff;
+  color: #0B1F3A;
+  font-family: var(--font-figtree), system-ui, -apple-system, sans-serif;
+}
+
+/* Consistent accessible focus ring */
+:focus-visible {
+  outline: 2px solid #D4AF5A;
+  outline-offset: 3px;
+}
